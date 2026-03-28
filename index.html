@@ -78,7 +78,7 @@ nav {
   font-family: 'Playfair Display', serif;
   font-size: 1.8rem; font-weight: 900; letter-spacing: 0.22em;
   background: linear-gradient(90deg, var(--mango2), var(--gold2), var(--mango));
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
   text-decoration: none;
 }
 .nav-links { display: flex; gap: 2.5rem; list-style: none; }
@@ -190,7 +190,7 @@ nav {
   display: block;
   background: linear-gradient(90deg, var(--mango3), var(--mango), var(--gold2), var(--mango2));
   background-size: 200%;
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
   font-style: italic;
   animation: revealLeft 1s 0.4s ease both, shimmer 4s 1.4s linear infinite;
 }
@@ -550,7 +550,7 @@ nav {
   color: var(--cream); padding: 0.8rem 1rem; border-radius: 2px;
   font-family: 'Outfit', sans-serif; font-size: 0.9rem;
   outline: none; transition: border-color 0.3s, box-shadow 0.3s;
-  -webkit-appearance: none;
+  appearance: none; -webkit-appearance: none;
 }
 .form-group input::placeholder { color: var(--text3); }
 .form-group input:focus, .form-group select:focus {
@@ -634,7 +634,7 @@ footer {
   font-family: 'Playfair Display', serif;
   font-size: 1.6rem; font-weight: 900; letter-spacing: 0.22em;
   background: linear-gradient(90deg, var(--mango2), var(--gold2));
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
 }
 footer p { font-size: 0.78rem; color: var(--text3); }
 .f-links { display: flex; gap: 2rem; }
